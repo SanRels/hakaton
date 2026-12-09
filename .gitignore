@@ -1,0 +1,4 @@
+/telemetry
+/evidence/*
+!/evidence/.gitkeep
+__pycache__/
