@@ -1,4 +1,4 @@
-FROM gcc:14-bookworm AS build
+FROM gcc:12-bookworm AS build
 WORKDIR /build
 COPY Makefile ./
 COPY src ./src
