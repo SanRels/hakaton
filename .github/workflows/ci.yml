@@ -24,3 +24,28 @@ jobs:
         with:
           name: reports
           path: evidence/
+  versions:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Получить историю проекта
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Поставить две метки проверенных версий
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          core_commit=$(git log --format=%H --grep='Реализованы обработка CSV' | tail -n 1)
+          if ! git rev-parse v0.1.0 >/dev/null 2>&1; then
+            test -n "$core_commit"
+            git tag -a v0.1.0 "$core_commit" -m 'Первая версия: обработка телеметрии на C++ и тесты'
+          fi
+          if ! git rev-parse v1.0.0 >/dev/null 2>&1; then
+            git tag -a v1.0.0 -m 'Полная учебная версия с веб-прототипом и материалами сдачи'
+          fi
+          git push origin v0.1.0 v1.0.0
