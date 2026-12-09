@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1110" viewBox="0 0 1000 1110">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#29455d"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="34" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#18354b">Обработка CSV: диаграмма активности</text>
+<circle cx="450" cy="65" r="10" fill="#18354b"/>
+<rect x="300" y="90" width="300" height="46" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="450.0" y="118.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Получить путь и открыть CSV</text>
+<polyline points="450,75 450,90" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<polygon points="450,155 560,195 450,235 340,195" fill="#fff7de" stroke="#29455d"/>
+<text x="450" y="200" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Файл открыт?</text>
+<polyline points="450,136 450,155" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<polyline points="560,195 800,195 800,250" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="816.0" y="187.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">нет</text>
+<rect x="675" y="250" width="250" height="60" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="800.0" y="285.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Ошибка в stderr; код 1</text>
+<circle cx="800" cy="345" r="11" fill="white" stroke="#18354b"/><circle cx="800" cy="345" r="7" fill="#18354b"/>
+<polyline points="800,310 800,334" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<polygon points="450,270 575,315 450,360 325,315" fill="#fff7de" stroke="#29455d"/>
+<text x="450" y="320" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Есть строка?</text>
+<polyline points="450,235 450,270" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="466.0" y="262.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">да</text>
+<rect x="310" y="395" width="280" height="45" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="450.0" y="422.5" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Прочитать строку</text>
+<polyline points="450,360 450,395" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="466.0" y="387.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">да</text>
+<polygon points="450,470 580,515 450,560 320,515" fill="#fff7de" stroke="#29455d"/>
+<text x="450" y="520" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Поля корректны?</text>
+<polyline points="450,440 450,470" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<rect x="690" y="490" width="240" height="50" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="810.0" y="520.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Пропустить строку</text>
+<polyline points="580,515 690,515" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="706.0" y="507.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">нет</text>
+<polyline points="810,540 810,775 175,775 175,315 325,315" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<rect x="295" y="595" width="310" height="60" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="450.0" y="620.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Обновить min, max,</text>
+<text x="450.0" y="640.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">сумму и количество</text>
+<polyline points="450,560 450,595" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="466.0" y="587.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">да</text>
+<polygon points="450,685 580,725 450,765 320,725" fill="#fff7de" stroke="#29455d"/>
+<text x="450" y="730" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Выше порога?</text>
+<polyline points="450,655 450,685" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<rect x="300" y="810" width="300" height="45" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="450.0" y="837.5" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Сохранить превышение</text>
+<polyline points="450,765 450,810" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="466.0" y="802.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">да</text>
+<polyline points="450,855 175,855 175,315 325,315" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<polyline points="320,725 175,725" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="191.0" y="717.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">нет</text>
+<rect x="650" y="875" width="310" height="55" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="805.0" y="897.5" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Вывести сводку</text>
+<text x="805.0" y="917.5" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">с сортировкой по ключу</text>
+<polyline points="575,315 965,315 965,855 805,855 805,875" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="981.0" y="847.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">нет</text>
+<rect x="650" y="955" width="310" height="55" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="805.0" y="977.5" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Вывести превышения</text>
+<text x="805.0" y="997.5" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">в исходном порядке</text>
+<polyline points="805,930 805,955" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="805" y="1048" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Завершить с кодом 0</text>
+<polyline points="805,1010 805,1025" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<circle cx="805" cy="1080" r="11" fill="white" stroke="#18354b"/><circle cx="805" cy="1080" r="7" fill="#18354b"/>
+</svg>

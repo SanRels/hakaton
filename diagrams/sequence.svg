@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#29455d"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="34" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#18354b">Диаграмма последовательности: веб-демонстрация</text>
+<rect x="5" y="70" width="190" height="50" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="100.0" y="100.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Пользователь</text>
+<path d="M100 120v480" stroke="#8a9cad" stroke-dasharray="5 5"/>
+<rect x="270" y="70" width="190" height="50" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="365.0" y="100.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Браузер</text>
+<path d="M365 120v480" stroke="#8a9cad" stroke-dasharray="5 5"/>
+<rect x="565" y="70" width="190" height="50" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="660.0" y="100.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">HTTP-сервер Python</text>
+<path d="M660 120v480" stroke="#8a9cad" stroke-dasharray="5 5"/>
+<rect x="875" y="70" width="190" height="50" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="970.0" y="100.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">telemetry (C++)</text>
+<path d="M970 120v480" stroke="#8a9cad" stroke-dasharray="5 5"/>
+<polyline points="100,170 365,170" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="232.5" y="157" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">Выбрать CSV и нажать «Обработать»</text>
+<polyline points="365,235 660,235" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="512.5" y="222" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">POST /api/process + CSV</text>
+<polyline points="660,330 970,330" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="815.0" y="317" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">Запустить C++ с временным файлом</text>
+<polyline points="970,415 660,415" fill="none" stroke="#29455d" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="815.0" y="402" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">stdout: SUMMARY и ALERT</text>
+<polyline points="660,485 365,485" fill="none" stroke="#29455d" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="512.5" y="472" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">Текстовый отчёт</text>
+<polyline points="365,555 100,555" fill="none" stroke="#29455d" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="232.5" y="542" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">Таблица и скачивание</text>
+<rect x="555" y="260" width="210" height="40" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="660.0" y="285.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Временный файл</text>
+<rect x="860" y="350" width="220" height="40" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="970.0" y="375.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Проверка и расчёт</text>
+<rect x="555" y="430" width="210" height="35" rx="9" fill="#edf6fa" stroke="#29455d"/>
+<text x="660.0" y="452.5" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Удалить файл</text>
+</svg>

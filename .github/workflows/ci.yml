@@ -14,6 +14,8 @@ jobs:
         run: make test
       - name: Проверить миллион строк и время
         run: make benchmark
+      - name: Проверить обработку через HTTP
+        run: bash scripts/check-web.sh
       - name: Проверить Docker
         run: bash scripts/check-docker.sh
       - name: Проверить сборку веб-контейнера

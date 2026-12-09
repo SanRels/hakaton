@@ -1,0 +1,16 @@
+@startuml
+left to right direction
+actor Оператор
+actor "Веб-сервер" as Web
+rectangle "Обработка CSV — Тоев Умар" {
+  usecase "Обработать CSV" as Process
+  usecase "Проверить строки" as Validate
+  usecase "Получить сводку" as Summary
+  usecase "Получить превышения" as Alerts
+}
+Оператор --> Process
+Web --> Process
+Process ..> Validate : <<include>>
+Process ..> Summary : <<include>>
+Process ..> Alerts : <<include>>
+@enduml

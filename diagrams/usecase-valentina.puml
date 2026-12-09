@@ -1,0 +1,18 @@
+@startuml
+left to right direction
+actor "Тимлид / DevOps" as DevOps
+actor Разработчик
+rectangle "Развёртывание — Мовзалевская Валентина" {
+  usecase "Запустить службу" as Start
+  usecase "Просмотреть журнал" as Logs
+  usecase "Проверить восстановление" as Restart
+  usecase "Собрать и проверить контейнер" as Docker
+  usecase "Запустить сборку и тесты CI" as CI
+}
+DevOps --> Start
+DevOps --> Logs
+DevOps --> Restart
+DevOps --> Docker
+Разработчик --> CI : отправляет коммит
+DevOps --> CI : проверяет результат
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+actor Пользователь as User
+participant Браузер as Browser
+participant "HTTP-сервер Python" as Server
+participant "telemetry (C++)" as CPP
+User -> Browser : выбрать CSV, нажать «Обработать»
+Browser -> Server : POST /api/process с CSV
+Server -> Server : сохранить временный файл
+Server -> CPP : запустить с путём к файлу
+CPP -> CPP : проверить строки и рассчитать результат
+CPP --> Server : SUMMARY и ALERT через stdout
+Server -> Server : удалить временный файл
+Server --> Browser : текстовый отчёт
+Browser --> User : таблица и скачивание отчёта
+@enduml

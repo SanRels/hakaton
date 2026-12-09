@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="600" viewBox="0 0 1050 600">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#29455d"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="525.0" y="34" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#18354b">Диаграмма прецедентов: участок Умара</text>
+<rect x="330" y="70" width="690" height="490" fill="none" stroke="#29455d"/>
+<text x="675" y="100" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#18354b">Обработка CSV — Тоев Умар</text>
+<circle cx="100" cy="170" r="12" fill="white" stroke="#29455d"/>
+<path d="M100 182v38 M77 200h46 M100 220l-20 28 M100 220l20 28" fill="none" stroke="#29455d"/>
+<text x="100" y="273" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Оператор</text>
+<circle cx="100" cy="390" r="12" fill="white" stroke="#29455d"/>
+<path d="M100 402v38 M77 420h46 M100 440l-20 28 M100 440l20 28" fill="none" stroke="#29455d"/>
+<text x="100" y="493" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Веб-сервер</text>
+<ellipse cx="480.0" cy="270.0" rx="110.0" ry="40.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="480.0" y="275.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Обработать CSV</text>
+<polyline points="130,200 370,265" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<polyline points="130,420 370,280" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<ellipse cx="842.5" cy="165.0" rx="142.5" ry="35.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="842.5" y="170.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Проверить строки</text>
+<polyline points="590,270 700,165" fill="none" stroke="#29455d" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="716.0" y="157.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">&lt;&lt;include&gt;&gt;</text>
+<ellipse cx="842.5" cy="315.0" rx="142.5" ry="35.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="842.5" y="320.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Получить сводку</text>
+<polyline points="590,270 700,315" fill="none" stroke="#29455d" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="716.0" y="307.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">&lt;&lt;include&gt;&gt;</text>
+<ellipse cx="842.5" cy="465.0" rx="142.5" ry="35.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="842.5" y="470.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Получить превышения</text>
+<polyline points="590,270 700,465" fill="none" stroke="#29455d" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="716.0" y="457.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">&lt;&lt;include&gt;&gt;</text>
+</svg>

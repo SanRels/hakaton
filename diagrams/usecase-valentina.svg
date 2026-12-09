@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="700" viewBox="0 0 1050 700">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#29455d"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="525.0" y="34" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#18354b">Диаграмма прецедентов: участок Валентины</text>
+<rect x="330" y="70" width="690" height="600" fill="none" stroke="#29455d"/>
+<text x="675" y="100" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#18354b">Развёртывание — Мовзалевская Валентина</text>
+<circle cx="140" cy="170" r="12" fill="white" stroke="#29455d"/>
+<path d="M140 182v38 M117 200h46 M140 220l-20 28 M140 220l20 28" fill="none" stroke="#29455d"/>
+<text x="140" y="273" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Тимлид / DevOps</text>
+<circle cx="140" cy="500" r="12" fill="white" stroke="#29455d"/>
+<path d="M140 512v38 M117 530h46 M140 550l-20 28 M140 550l20 28" fill="none" stroke="#29455d"/>
+<text x="140" y="603" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Разработчик</text>
+<ellipse cx="735.0" cy="170.0" rx="235.0" ry="35.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="735.0" y="175.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Запустить службу</text>
+<polyline points="170,200 500,170" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<ellipse cx="735.0" cy="270.0" rx="235.0" ry="35.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="735.0" y="275.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Просмотреть журнал</text>
+<polyline points="170,200 500,270" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<ellipse cx="735.0" cy="370.0" rx="235.0" ry="35.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="735.0" y="375.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Проверить восстановление</text>
+<polyline points="170,200 500,370" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<ellipse cx="735.0" cy="470.0" rx="235.0" ry="35.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="735.0" y="475.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Собрать и проверить контейнер</text>
+<polyline points="170,200 500,470" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<ellipse cx="735.0" cy="580.0" rx="235.0" ry="35.0" fill="#edf6fa" stroke="#29455d"/>
+<text x="735.0" y="585.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#18354b">Запустить сборку и тесты CI</text>
+<polyline points="170,200 500,580" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<polyline points="170,530 500,580" fill="none" stroke="#29455d"  marker-end="url(#arrow)"/>
+<text x="516.0" y="572.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#18354b">отправляет коммит</text>
+</svg>
