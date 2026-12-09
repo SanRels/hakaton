@@ -1,0 +1,18 @@
+name: Сборка и проверки телеметрии
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Получить исходники
+        uses: actions/checkout@v4
+      - name: Собрать программу
+        run: make
+      - name: Проверить корректность
+        run: make test
+      - name: Проверить большой CSV
+        run: make benchmark
+      - name: Проверить контейнер
+        run: bash scripts/check-docker.sh
+      - name: Проверить веб-контейнер
+        run: docker build -f Dockerfile.web -t hakaton-web:local .

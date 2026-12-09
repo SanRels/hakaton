@@ -1,0 +1,14 @@
+[Unit]
+Description=ISPS telemetry CSV processing
+StartLimitIntervalSec=0
+
+[Service]
+Type=exec
+ExecStart="@PROJECT@/telemetry" "@PROJECT@/data/telemetry_100.csv"
+Restart=on-failure
+RestartSec=2
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
